@@ -3,6 +3,7 @@
   import L from "leaflet";
   import "leaflet/dist/leaflet.css";
 
+  import AutoGraticule from "leaflet-auto-graticule";
 
   const mapContainer = ref(null);
   let rectangle = null;
@@ -37,6 +38,9 @@
       attribution: '&copy; OpenSeaMap contributors'
     }).addTo(map);
 
+    // a graticule
+    const graticuleOverlay = new AutoGraticule().addTo(map);
+
     // A layer with navigational aids (seamarks) via WMS, on top of all layers
     const seamarkOverlay = L.tileLayer.wms("http://ows.openseamap.org/seamark/wms", {
       layers: "seamark",
@@ -57,6 +61,7 @@
     const overlayMaps = {
       "Local Tiles": localTiles,
       "OpenSeaMap": seamapLayer,
+      "Graticule": graticuleOverlay,
       "Seamarks": seamarkOverlay
     };
 

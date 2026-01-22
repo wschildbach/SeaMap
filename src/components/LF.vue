@@ -29,7 +29,7 @@
         attribution: "data generated from GEBCO https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use",
         minZoom: 0,
         maxZoom: 14,
-        errorTileUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQI12NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=' // transparent 1x1 PNG
+        errorTileUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAtJREFUCNdjYAACAAAFAAHiJgWbAAAAAElFTkSuQmCC' // transparent 1x1 PNG
     }).addTo(map);
 
     // OpenSeaMap (hydrography) layer placed above local tiles

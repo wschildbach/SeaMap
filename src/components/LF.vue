@@ -26,7 +26,7 @@
     const localTiles = L.tileLayer('http://localhost:8082/{z}/{x}/{y}.png', {
         tms: true,
         opacity: 0.5,
-        attribution: "",
+        attribution: "data generated from GEBCO https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use",
         minZoom: 7,
         maxZoom: 14,
         bounds: [[48.087782, 18.845], [29.199, 42.806756]],
